@@ -13,6 +13,7 @@ venv/
 *.out
 a.out
 *.exe
+*.h.pch
 
 # Editors and IDEs
 .idea/
